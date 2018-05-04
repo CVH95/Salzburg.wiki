@@ -8,5 +8,6 @@ Welcome to the ROVI2_Object_Avoidance wiki!
  - Richàrd
  - Mathesh
 
-April - May 2018
-SDU Robotics - University of Southern Denmark
+April-May 2018
+
+SDU Robotics - University of Southern Denmark.
