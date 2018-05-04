@@ -21,14 +21,16 @@ This directory contains all the ROS programs organized by packages:
  - caros: collection of nodes to interface with the UR5 (provided in the course).
  - planner: code that implements the anytime planning algorithm for online path planning.
  - red\_ball\_detection: collection of all the vision nodes, that include detection, calibration and triangulation and Kalman Filter for movement prediction.
+ - robot\_state\_monitoring: Node just to monitor the state of the robot in real time. more for debugging purposes.
  - ur\_caros\_example: slightly modificated from the one given in class at the ROS lecture. Used to set the robot in the starting configuration.
 
 ### RWStudio
 
 This directory contains test programs used to try different RobWork functions.
 
-### Work
+### WorkCell\_scenes
 
+This directory contains the simulated RobWorkStudio WorkCells corresponding to the WorkStation in the Lab.
 
 ## Software used
 
