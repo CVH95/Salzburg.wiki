@@ -34,8 +34,8 @@ This directory contains the simulated RobWorkStudio WorkCells corresponding to t
 
 ## Software used
 
- - ROS libraries. 
- - OpenCV for Vision.
- - RobWork.
- - CAROS-SDU.
- - Point Grey Driver for BumbleBee stereo camera.
+ - [ROS](http://wiki.ros.org/ROS/Tutorials) libraries. 
+ - [OpenCV 3.0.0](https://docs.opencv.org/3.0.0/d9/df8/tutorial_root.html) for Vision.
+ - [RobWork](http://www.robwork.dk/apidoc/nightly/rw/).
+ - [CAROS-SDU](https://gitlab.com/caro-sdu/caros).
+ - [Point Grey Camera Driver](http://wiki.ros.org/pointgrey_camera_driver) for BumbleBee stereo camera.
