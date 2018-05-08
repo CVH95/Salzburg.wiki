@@ -27,6 +27,13 @@ Export URI and IP (THIS HAS TO BE DONE FOR ANY NEW TERMINAL USED TO RUN ROS COMM
 $ export ROS_MASTER_URI=http://192.168.100.52:11311/
 $ export ROS_IP=192.168.100.25
 ```
+There is a .sh script to do that faster in /ROS\_pkgs directory. To run it:
+
+```sh 
+$ . ROS_pkgs/export_master.sh
+```
+Use `.` instead of `./` to execute it to tell the system that you want these changes to be applied in the current terminal.
+
 ### To connect to the camera:
 
 ##### 1. Install the camera driver (WorkCell's computer):
