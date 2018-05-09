@@ -1,6 +1,6 @@
 # Instructions
 
-First, do all the connection setup steps (in the previous pages).Then:
+First, do all the connection setup steps (in the previous pages). Also remember to set the speed of the robot in the Teach Pendant (until now I have only used between 30-40%). Then:
 
 ### 1. Start by setting up the WorkCell's computer.
 
@@ -57,4 +57,12 @@ $ rosrun planner collision_detector
 
 ```
 $ rosrun planner anytime_planner
+```
+
+### Testing the WorkCell:
+
+If you want to test first if the WorkCell is fine, and the path planner actually avoids collisions with the table, the camera post, the computer... Just run the off-line planner and check:
+
+```
+$ rosrun planner planner
 ```
