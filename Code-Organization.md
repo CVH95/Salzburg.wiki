@@ -60,6 +60,7 @@ Nodes:
   - `collision_detector`: Receives the triangulated coordinates of the ball from the vision nodes and checks for collisions in the path. Returns boolean messages used by the on-line path planner. 
   - `triangulation_listener`: Test node to check if the detection package is working and sending coordinates.
   - `collision_listener`: Test node to check if the collision detector is working.
+  - `planner`: Off-line path planning. Just takes into account the WorkStation to plan.
   - `test_collision`: Test program to check if the ball is created and moving inside the WorkCell.
 
 ## robot\_state\_monitoring package:
