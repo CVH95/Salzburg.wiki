@@ -66,7 +66,7 @@ Nodes:
 
 File list:
 
--`src/`
+- `src/`
 
      - main.cpp
 
