@@ -1,4 +1,4 @@
-# Code Structure
+# Code Organization
 
 The whole repository is a collection of programs working on different areas and and with different functionalities. All the ROS code to run the application are in ROS\_pkgs. The different packages group all the necessary nodes.
 
